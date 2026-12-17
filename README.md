@@ -29,7 +29,7 @@ cd llmate
 pip install torch chess numpy
 ```
 
-Download `llmate.pt` from the [Releases](https://github.com/shapatov/llmate/releases) page or from Hugging Face and put it next to `uci.py`.
+Download `llmate.pt` from the [Releases](https://github.com/shapatov/llmate/releases) page or from [Hugging Face](https://huggingface.co/shapatov/LLMate) and put it next to `uci.py`.
 
 ## Usage
 LLMate is UCI-compliant, so it works with any chess GUI.
