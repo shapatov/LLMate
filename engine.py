@@ -420,6 +420,13 @@ def search(b: chess.Board, clock: float, inc: float, maxdepth: int = inf) -> che
     global pvGlobal
     global pvLast
     
+    if not any(b.legal_moves):
+        while clock == -1 and timeCutoff == inf:
+            time.sleep(0.01)
+        print("bestmove 0000")
+        sys.stdout.flush()
+        return
+    
     nodes=0
     pvLast=[]
 
